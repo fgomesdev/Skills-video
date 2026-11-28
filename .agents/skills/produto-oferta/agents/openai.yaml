@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fidelidade do produto e da oferta"
+  short_description: "Conferir o produto e fatos comerciais anunciados"
+  default_prompt: "Use $produto-oferta para trabalhar nesta peça da Dona Bella conforme o briefing."

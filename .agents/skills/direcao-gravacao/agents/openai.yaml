@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direção de gravação de calçados"
+  short_description: "Orientar tomadas de calçados com o celular"
+  default_prompt: "Use $direcao-gravacao para trabalhar nesta peça da Dona Bella conforme o briefing."

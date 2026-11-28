@@ -1,0 +1,4 @@
+interface:
+  display_name: "Olhar do consumidor"
+  short_description: "Avaliar desejo e barreiras à compra de calçados"
+  default_prompt: "Use $olhar-consumidor para trabalhar nesta peça da Dona Bella conforme o briefing."

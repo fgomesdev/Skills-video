@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sinais de artificialidade"
+  short_description: "Encontrar deformações e edição artificial"
+  default_prompt: "Use $sinais-artificialidade para trabalhar nesta peça da Dona Bella conforme o briefing."

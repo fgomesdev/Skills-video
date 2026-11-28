@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retenção e potencial de alcance"
+  short_description: "Julgar retenção sem prometer viralização"
+  default_prompt: "Use $retencao-alcance para trabalhar nesta peça da Dona Bella conforme o briefing."

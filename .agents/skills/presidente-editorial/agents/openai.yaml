@@ -1,0 +1,4 @@
+interface:
+  display_name: "Presidente editorial"
+  short_description: "Coordenar o estúdio e liberar revisões com evidência"
+  default_prompt: "Use $presidente-editorial para trabalhar nesta peça da Dona Bella conforme o briefing."

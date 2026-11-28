@@ -1,0 +1,255 @@
+{
+  "checked_on": "2026-11-28",
+  "import_mode": "redação própria; referências externas, sem cópia integral de código/texto",
+  "repositories": [
+    {
+      "repo": "gitethanwoo/video-editing",
+      "url": "https://github.com/gitethanwoo/video-editing",
+      "stars": 6,
+      "last_push": "2026-11-12T20:56:10Z",
+      "license_reported": "MIT",
+      "revision": "8b633c2d698410e523f95335aa6433766264cc7f",
+      "decision": [
+        "adotar método",
+        "Análise temporal de referências, distinção entre observado/medido/interpretado e edição rastreável.",
+        "Métodos informam analise-referencias e edicao-video. make-product-video é demonstração de software, não calçados."
+      ]
+    },
+    {
+      "repo": "vidmoat/skills",
+      "url": "https://github.com/vidmoat/skills",
+      "stars": 2,
+      "last_push": "2026-11-14T22:06:55Z",
+      "license_reported": "Apache-2.0",
+      "revision": "ec2c2a944a2d4524d4b3affc6af315511946d6b5",
+      "decision": [
+        "adotar método",
+        "Estratégia curta, ritmo, texto, som e identidade visual.",
+        "Mecânicas MCP do Vidmoat não são copiadas; números são referências ajustáveis. Textos têm licença CC-BY-4.0 e código Apache-2.0 segundo o projeto."
+      ]
+    },
+    {
+      "repo": "iamaanahmad/agents-video-editing-skills",
+      "url": "https://github.com/iamaanahmad/agents-video-editing-skills",
+      "stars": 8,
+      "last_push": "2026-11-23T05:56:47Z",
+      "license_reported": "MIT",
+      "revision": "981466bde5d5044d08cb5af391770bfd16f9c4e4",
+      "decision": [
+        "adotar método",
+        "Separação entre planejamento, execução e revisão técnica do arquivo.",
+        "Parâmetros de fps, loudness e safe-zone não viram exigências universais. Scripts upstream não foram importados."
+      ]
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "stars": 8223,
+      "last_push": "2026-11-24T17:19:19Z",
+      "license_reported": "não detectada na API",
+      "revision": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "decision": [
+        "execução opcional",
+        "Fonte oficial de orientação para composições, textos, legendas e render programados.",
+        "Requer runtime próprio; verificar condições de uso atuais do Remotion. Não presumir que código e documentação têm licença idêntica."
+      ]
+    },
+    {
+      "repo": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "stars": 31692,
+      "last_push": "2026-10-08T22:17:01Z",
+      "license_reported": "MIT",
+      "revision": "43cfc566833548093455c9d4a46bd69913b7e552",
+      "decision": [
+        "referência complementar",
+        "Controle de montagem, preservação de fontes e revisão após exportação.",
+        "Foco audio-first e transcrição não é padrão para montagem musical de calçados; não copiar exigências universais de fades, concat ou delegação."
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars": 4802,
+      "last_push": "2026-11-19T17:07:10Z",
+      "license_reported": "Apache-2.0",
+      "revision": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "decision": [
+        "integração opcional",
+        "Fonte para desenvolvimento de integração com Gemini quando houver API.",
+        "Não é curso de edição; não instalar API nem transportar nomes de modelos, custos ou limites do snapshot como verdade permanente."
+      ]
+    },
+    {
+      "repo": "clonn/awesome-agent-video-skills",
+      "url": "https://github.com/clonn/awesome-agent-video-skills",
+      "stars": 23,
+      "last_push": "2026-10-10T03:47:45Z",
+      "license_reported": "MIT",
+      "revision": "5747288335fffc2f599cde0d41f0dd54d700f51d",
+      "decision": [
+        "descoberta apenas",
+        "Catálogo ajuda a localizar alternativas.",
+        "Não contém coleção própria de skills de edição para importar."
+      ]
+    },
+    {
+      "repo": "rtadewald/agent-video-editor",
+      "url": "https://github.com/rtadewald/agent-video-editor",
+      "stars": 21,
+      "last_push": "2026-11-24T01:41:47Z",
+      "license_reported": "não detectada na API",
+      "revision": "1cf578458a1161c3e57536a0785dd5971da76dd5",
+      "decision": [
+        "referência complementar",
+        "Organização em etapas, versões, revisão e aprendizado.",
+        "Não copiar estrutura pessoal, app local ou publicação automática; licença geral não detectada na API."
+      ]
+    },
+    {
+      "repo": "Mohcen56/ytb-research-skills",
+      "url": "https://github.com/Mohcen56/ytb-research-skills",
+      "stars": 91,
+      "last_push": "2026-11-18T12:12:46Z",
+      "license_reported": "MIT",
+      "revision": "42a032db9c49612929e79a17aabdf111e2607e30",
+      "decision": [
+        "adotar método",
+        "Análise de referências, quadros e transcrição, com aprendizado reutilizável.",
+        "Amostras não equivalem a assistir quadro a quadro. Métricas exigem fonte real; salvar preferência só após aprovação."
+      ]
+    },
+    {
+      "repo": "Mohcen56/ytb-edit-kit",
+      "url": "https://github.com/Mohcen56/ytb-edit-kit",
+      "stars": 121,
+      "last_push": "2026-11-28T10:31:04Z",
+      "license_reported": "MIT",
+      "revision": "6da735a68fa9d61e982947c48236e34dc3a63488",
+      "decision": [
+        "adotar método",
+        "Identidade em arquivos, timeline e correções por tempo com preservação de versões.",
+        "Kit é centrado em narração/tutoriais; regras como sem texto sobre b-roll não são obrigatórias para sapatos."
+      ]
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars": 91803,
+      "last_push": "2026-11-28T12:41:26Z",
+      "license_reported": "Apache-2.0",
+      "revision": "95fbc4fc9d217334201f90bd20bd688a3dfbc98f",
+      "decision": [
+        "execução opcional",
+        "Composição determinística de HTML/CSS/JS e mídia em vídeo.",
+        "Não é gerador de pixels nem edição por si só no Gemini do navegador. Instalação não incluída."
+      ]
+    },
+    {
+      "repo": "win4r/video-director",
+      "url": "https://github.com/win4r/video-director",
+      "stars": 552,
+      "last_push": "2026-11-26T07:06:48Z",
+      "license_reported": "MIT",
+      "revision": "37d500e30a41c93a540def5f4966324e81de2bd8",
+      "decision": [
+        "adotar método",
+        "Critérios antes e depois da produção, revisão independente e cartões de correção.",
+        "Escopo principal é vídeo escrito em código. Não usar stand-in procedural como representação fiel de sapato sem fotos."
+      ]
+    },
+    {
+      "repo": "Leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "stars": 5965,
+      "last_push": "2026-11-22T00:30:14Z",
+      "license_reported": "MIT",
+      "revision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+      "decision": [
+        "execução opcional",
+        "Ferramentas de análise e produção de som para apoiar revisão sonora.",
+        "Não atribuir escuta sem executar e inspecionar; catálogo, armazenamento e requisitos devem ser verificados no uso."
+      ]
+    },
+    {
+      "repo": "talsiach/take-one",
+      "url": "https://github.com/talsiach/take-one",
+      "stars": 491,
+      "last_push": "2026-11-24T08:31:27Z",
+      "license_reported": "MIT",
+      "revision": "38eb9030c88d14c12360889cd8317f8ffb81e9ab",
+      "decision": [
+        "adotar método",
+        "Divisão de responsabilidades e revisão fresca do artefato.",
+        "Não copiar modelo específico, estimativas de tokens/preço, burocracia ou pontos de aprovação incompatíveis com as três perguntas."
+      ]
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "stars": 23221,
+      "last_push": "2026-11-27T18:23:26Z",
+      "license_reported": "Apache-2.0",
+      "revision": "85ad62df7ab3a72e87b6bfab7dc5591fc0dde518",
+      "decision": [
+        "referência complementar",
+        "Vocabulário de movimento, sincronização e revisão por evidências.",
+        "Foco web/desktop; cartões não são anúncios de calçados prontos. Efeitos não podem deformar produto."
+      ]
+    },
+    {
+      "repo": "tomimandalaputra/vertical-product-ads",
+      "url": "https://github.com/tomimandalaputra/vertical-product-ads",
+      "stars": 2,
+      "last_push": "2026-11-12T04:48:09Z",
+      "license_reported": "MIT",
+      "revision": "7a2913743a129e77eeba2153cc176bebbb46ebcc",
+      "decision": [
+        "incluir princípios",
+        "Nova análise: conceito/briefing antes da montagem e foco em anúncios verticais de produto.",
+        "Não adotar autopilot que se autoaprova, nem alegação universal de incapacidade visual. Conteúdo exige adaptação de idioma, categoria e ferramentas."
+      ]
+    },
+    {
+      "repo": "PostPlusAI/hook-skills",
+      "url": "https://github.com/PostPlusAI/hook-skills",
+      "stars": 4,
+      "last_push": "2026-05-05T11:49:55Z",
+      "license_reported": "Apache-2.0",
+      "revision": "c67f1cb84ccd283697b7a56d683c9b2c0deac4d8",
+      "decision": [
+        "incluir princípios",
+        "Nova análise: extrair promessa inicial, pergunta do espectador e limites do que adaptar.",
+        "Não carregar só abertura quando o pedido é vídeo completo. Não incorporar divulgação obrigatória do serviço PostPlus."
+      ]
+    },
+    {
+      "repo": "krea-ai/skills",
+      "url": "https://github.com/krea-ai/skills",
+      "stars": 30,
+      "last_push": "2026-10-21T01:22:50Z",
+      "license_reported": "MIT",
+      "revision": "9239bb449a8acefd5effef73a548b7322b5d1f10",
+      "decision": [
+        "incluir princípios",
+        "Nova análise: fotografia comercial, evidência do produto e revisão de fidelidade.",
+        "Não impor Krea MCP, anúncios pagos ou escolha de modelo. Geração comercial não substitui fonte visual real."
+      ]
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "aD9X6Lc3dVk",
+      "access": "transcrição automática completa e descrição"
+    },
+    {
+      "id": "oTWUyW_bR-g",
+      "access": "transcrição automática completa e descrição"
+    },
+    {
+      "id": "dfGifpSSCfM",
+      "access": "transcrição automática completa e descrição"
+    }
+  ]
+}
+

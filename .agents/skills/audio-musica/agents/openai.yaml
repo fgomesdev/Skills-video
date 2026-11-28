@@ -1,0 +1,4 @@
+interface:
+  display_name: "Áudio e música"
+  short_description: "Conferir música, voz e sincronização com evidência"
+  default_prompt: "Use $audio-musica para trabalhar nesta peça da Dona Bella conforme o briefing."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roteiro de Reels e TikTok"
+  short_description: "Escrever cenas, textos e falas para Reels e TikTok"
+  default_prompt: "Use $roteiro-reels para trabalhar nesta peça da Dona Bella conforme o briefing."

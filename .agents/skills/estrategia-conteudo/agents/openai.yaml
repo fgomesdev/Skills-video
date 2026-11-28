@@ -1,0 +1,4 @@
+interface:
+  display_name: "Estratégia do conteúdo"
+  short_description: "Definir objetivo e direção comercial de cada peça"
+  default_prompt: "Use $estrategia-conteudo para trabalhar nesta peça da Dona Bella conforme o briefing."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edição de vídeo"
+  short_description: "Montar vídeos reais após liberação do briefing"
+  default_prompt: "Use $edicao-video para trabalhar nesta peça da Dona Bella conforme o briefing."

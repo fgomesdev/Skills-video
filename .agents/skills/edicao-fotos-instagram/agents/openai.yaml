@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edição de fotos do Instagram"
+  short_description: "Editar fotos reais para feed, carrosséis e Stories"
+  default_prompt: "Use $edicao-fotos-instagram para trabalhar nesta peça da Dona Bella conforme o briefing."

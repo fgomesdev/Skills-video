@@ -1,0 +1,4 @@
+interface:
+  display_name: "Identidade visual da loja"
+  short_description: "Aplicar a marca sem esconder o produto"
+  default_prompt: "Use $identidade-marca para trabalhar nesta peça da Dona Bella conforme o briefing."

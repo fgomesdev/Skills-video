@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptar referências à loja"
+  short_description: "Adaptar referências a calçados e à identidade da loja"
+  default_prompt: "Use $adaptacao-referencias para trabalhar nesta peça da Dona Bella conforme o briefing."

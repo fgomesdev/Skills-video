@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exportação e enquadramento"
+  short_description: "Adaptar formatos e arquivos para cada destino"
+  default_prompt: "Use $exportacao-plataformas para trabalhar nesta peça da Dona Bella conforme o briefing."

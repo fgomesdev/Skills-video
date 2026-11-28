@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisão técnica e visual"
+  short_description: "Conferir arquivos e defeitos visuais antes da entrega"
+  default_prompt: "Use $revisao-tecnica para trabalhar nesta peça da Dona Bella conforme o briefing."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analisar vídeos de referência"
+  short_description: "Entender vídeos enviados e registrar estilo com evidência"
+  default_prompt: "Use $analise-referencias para trabalhar nesta peça da Dona Bella conforme o briefing."

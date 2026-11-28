@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resultados e experimentos"
+  short_description: "Aprender com métricas e testar hipóteses reais"
+  default_prompt: "Use $resultados-experimentos para trabalhar nesta peça da Dona Bella conforme o briefing."
